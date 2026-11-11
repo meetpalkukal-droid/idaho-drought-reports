@@ -1,5 +1,8 @@
 {
   "groundwater_districts": [],
   "irrigation_organizations": [],
-  "water_districts": []
+  "water_districts": [
+    "13M Cottonwood, Battle and Stockton Creeks",
+    "74W Texas, Hawley,Timber, Junction, Bull, Jake and Canyon Creeks"
+  ]
 }
